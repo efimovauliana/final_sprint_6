@@ -14,7 +14,7 @@ func isMorse(s string) bool {
     }
 
     for _, r := range s {
-        if r != '.' && r != '-' {
+        if r != '.' && r != '-' && r != ' ' && r != '\n' && r != '\t' && r != '\r' {
             
             if unicode.IsLetter(r) || unicode.IsDigit(r) {
                 return false
